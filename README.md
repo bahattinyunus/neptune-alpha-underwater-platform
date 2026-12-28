@@ -2,6 +2,9 @@
 
 # 🌊 PROJECT NEPTUNE ALPHA: THE TRANSCENDENTAL COMMAND CENTER
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ```text
 [SYSTEM INITIALIZATION: DEEP DIVE MODE]
 > Kernel Loading.......................................... [OK]
